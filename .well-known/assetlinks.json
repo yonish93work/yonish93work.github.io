@@ -3,7 +3,7 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "io.github.yonish93work.uvoiteiman",
+      "package_name": "com.uvoiteiman.app",
       "sha256_cert_fingerprints": [
         "87:EB:7C:E2:F7:F5:21:75:6E:54:0D:12:3B:40:D8:B6:D0:C6:62:FF:74:24:0F:78:FD:8C:4B:0F:BA:09:BA:B8"
       ]
